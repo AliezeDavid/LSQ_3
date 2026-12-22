@@ -15,3 +15,7 @@ This problem demonstrates how to use the `.empty()` method to confirm whether th
 - Conditional statements
 
 ## 📎 Output Example
+
+```text
+false
+```
